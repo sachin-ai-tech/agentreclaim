@@ -1,0 +1,14 @@
+[build-system]
+requires=["setuptools>=61"]
+build-backend="setuptools.build_meta"
+[project]
+name="agentreclaim"
+version="0.1.0"
+description="See what your AI agents left on your Windows PC. Scan first, approve, undo anytime."
+readme="README.md"
+license={text="MIT"}
+requires-python=">=3.9"
+[project.scripts]
+agentreclaim="agentreclaim.cli:main"
+[tool.setuptools]
+packages=["agentreclaim"]
